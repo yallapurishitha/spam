@@ -1,2 +1,4 @@
-[InternetShortcut]
-URL=https://github.com/chandubole/spamguard/blob/main/.gitignore
+__pycache__/
+*.pyc
+.venv/
+venv/
